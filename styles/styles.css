@@ -1,0 +1,20 @@
+@import url("base.css");
+.target-div {
+    position: absolute;
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+.is-bouncing {
+  animation: bounce 1s ease infinite;
+  position: relative;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    width: 60px;
+  }
+  50% {
+    width: 900px;
+  }
+}
